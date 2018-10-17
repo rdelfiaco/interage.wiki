@@ -1,4 +1,4 @@
-Toda vez que colocar o projeto em homologação ou em produção deverá ter número da versão: v1.0.0 , usando o seguinte critério:  VERSÃO. RELEASE. REVISÃO
+Toda vez que colocar o InterageCRM em homologação ou em produção deverá ter número da versão: v1.0.0 , usando o seguinte critério:  VERSÃO. RELEASE. REVISÃO
 
 VERSÃO: Acrescenta-se um numero a VERSÃO se o projeto for uma evolução.
 
