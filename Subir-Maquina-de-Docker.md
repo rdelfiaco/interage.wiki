@@ -32,3 +32,10 @@ Depois executar os comando:
 
 1. `exit`
 2. `docker restart c019c3553504`
+
+
+## Alterar remote
+
+git remote remove origin
+git remote add origin 'url do repositorio'
+git remote show origin
