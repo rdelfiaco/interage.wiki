@@ -2,8 +2,8 @@
 Pesquisar pelo texto `TROCA DADOS SERVIDOR`
 
 Comentar e descomentar informações referentes:
-1. Mudar  versão. (app.component.ts)
-2. Botão de Servidor de Teste (app.component.html)
+1. Mudar  versão. (base-layout-component.tx)
+2. Botão de Servidor de Teste (base-layout.html)
 3. HTTP (shared/services/connectHTTP.ts)
 4. Servidor do Bando (server/src/config/dbConnection.js)
 5. Porta do servidor (server/src/config/nodeStart.js)
