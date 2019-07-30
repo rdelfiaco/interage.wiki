@@ -39,3 +39,7 @@ Depois executar os comando:
 git remote remove origin
 git remote add origin 'url do repositorio'
 git remote show origin
+
+
+
+systemctl restart docker.service
