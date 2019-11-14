@@ -8,7 +8,7 @@ Comentar e descomentar informações referentes:
 4. Servidor do Bando (server/src/config/dbConnection.js)
 5. Porta do servidor (server/src/config/nodeStart.js)
 
-Depois gerar a versão com o comando `ng build --prod --output-path ../producao`
+Depois gerar a versão com o comando `ng build --prod --aot true --output-path ../producao`
 
 Fazer Commit da versão
 
